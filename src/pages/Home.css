@@ -1,0 +1,212 @@
+.img-1 img {
+  width: 650px;
+ 
+}
+.About{
+    gap: 5rem;
+    padding-left: 5rem !important;
+}
+.Types {
+ border: 1px dashed #20c997;
+  background-color: white;
+  text-align: center;
+  padding: 1.5rem;
+  transition: 0.3s ease;
+  width: 15rem;
+  border-radius: 10px;
+}
+
+/* Remove fixed width */
+.Types img {
+  width: 60px;
+  padding: 10px;
+ border: 1px dashed #20c997;
+ 
+  margin-bottom: 1rem;
+ margin-left: 4rem;
+
+  transition: 0.3s ease;
+}
+
+/* Hover Effects */
+.Types:hover {
+  background-color: aqua;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.Types:hover img {
+  background-color: white;
+}
+.Property {
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.Listing button {
+  
+  border-radius: 5rem;
+   border: 1px solid cyan;
+}
+.Listing-1{
+  background-color: aqua;
+   border-radius: 5rem;
+   border: 1px solid cyan;
+}
+.Listing-2{
+  flex-wrap: wrap;
+}
+.For-Sell{
+   width: 23rem;
+}
+.For-Sell img{
+  width: 23rem;
+}
+.para{
+  position: absolute;
+ border: 1px dashed #20c997;
+  margin-top: 10px;
+  font-size: 15px;
+  background-color: aqua;
+  padding: 0 2px 0 2px;
+  border-radius: 5px;
+  margin-left: 10px;
+  padding: 2px;
+}
+.para-1{
+  border:none;
+  margin-top: 10px;
+  font-size: 15px;
+  background-color: white;
+  margin-top: 13.7rem;
+  position: absolute;
+  padding: 0 2px 0 2px;
+  border-radius: 2px;
+  margin-left: 10px;
+  padding: 2px;
+}
+.House{
+  color: green;
+}
+.Golden{
+border-top: 1px dashed #20c997;
+ padding-top: 1rem;
+}
+.Golden p{
+ border-right: 1px dashed #20c997;
+  padding-right:7px ;
+  
+}
+.Appartment{
+  flex-wrap: wrap;
+}
+.Browse{
+  background-color: green;
+  color: white;
+  padding: 5px 20px;
+  border: 1px solid darkgreen;
+  border-radius: 5px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-top: 2rem;
+}
+.Agents{
+  width: 19rem;
+}
+.Agents img{
+ width: 19rem;
+ height: 19rem;
+}
+.facebook{
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  margin-top: 15rem;
+  margin-left: 6.7rem;
+  gap: 5px;
+ 
+}
+.facebook i{
+  background-color: white;
+  font-size: 20px;
+  width: 2rem;
+  padding-top: 5px;
+  box-shadow: 0 0 10px rgb(234, 234, 232);
+  height: 2rem;
+  border-radius: 50%;
+  
+}
+.Agents-1{
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.Clients{
+border: 1px solid gainsboro;
+padding: 5px 0 0 10px;
+box-shadow: 0 0 5px gray;
+
+}
+.Clients-1 img{
+  width: 3rem;
+  height: 3rem;
+}
+.footer {
+  background-color: #0f2c44;
+}
+
+.footer-link {
+  display: block;
+  color: #cfd8dc;
+  margin-bottom: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #00c6a9;
+  padding-left: 5px;
+  
+}
+.Photo{
+  border: 1px solid black;
+  width: 20rem;
+  height: 5rem;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.Photo img{
+  width: 3rem;
+  height: 5rem;
+  flex-wrap: wrap;
+}
+
+.btn-social {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* content pages */
+
+.info-box {
+  background-color: #e9f7f3;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px dashed #20c997;
+  gap: 15px;
+  font-weight: 500;
+}
+
+.icon {
+  font-size: 20px;
+  color: #20c997;
+  background: #fff;
+  padding: 12px;
+  border-radius: 50%;
+  border: 1px dashed #20c997;
+}

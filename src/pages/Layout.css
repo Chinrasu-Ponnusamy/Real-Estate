@@ -1,0 +1,21 @@
+/* .navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10rem;
+    width: 70rem;
+    position: fixed;
+} */
+.navbar-brand img{
+    width: 3rem;
+    padding: 7px;
+   border: 1px dashed #20c997;
+    border-radius: 50%;
+   
+}
+.navbar-brand{
+    color: rgb(5, 157, 50);
+}
+.nav-link:active{
+    color: lightseagreen;
+}
